@@ -183,7 +183,7 @@ s.  datapixx.   dio.    useForReward = 1; % 0 for adc IR
  %s.	pldaps.	dirs.	wavfiles = 'Y:\Data\Awake\Ferret_behavioral_box'; %'C:\Users\BriggsLabNaturalSc\Documents\ferret behavior\PLDAPSNL-master\beepsounds'; %SZ
  s.     pldaps. dirs. data = '~/pldapsData';
  s.     pldaps. dirs. dataTmp = '~/pldapsTemp';
- s.     pldaps. dirs. wavfiles = '~/PLDAPSBL/beepsounds'; 
+ s.     pldaps. dirs. wavfiles = '~/code/PLDAPSBL/beepsounds'; 
 
 %s.	pldaps.	draw.
 %s.	pldaps.	draw.	cursor.
